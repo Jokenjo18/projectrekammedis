@@ -1,0 +1,14 @@
+/* Ubah warna primer menjadi warna hijau tentara */
+.bg-primary {
+  background-color: #3e8e41 !important; /* Warna hijau tentara */
+}
+
+/* Ubah warna sekunder menjadi warna hijau tentara yang lebih gelap */
+.bg-secondary {
+  background-color: #2f6d31 !important; /* Warna hijau tentara yang lebih gelap */
+}
+
+/* Ubah warna teks menjadi putih */
+.text-primary {
+  color: #ffffff !important;
+}
